@@ -1,0 +1,65 @@
+{
+  "contract_version": 1,
+  "fields": [
+    {
+      "name": "item_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "unit_price",
+      "type": "decimal128(12, 2)",
+      "nullable": false
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "stock_count",
+      "type": "int32",
+      "nullable": false
+    },
+    {
+      "name": "available_at",
+      "type": "timestamp[us, tz=UTC]",
+      "nullable": true
+    },
+    {
+      "name": "source_url",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "observed_at",
+      "type": "timestamp[us, tz=UTC]",
+      "nullable": false
+    },
+    {
+      "name": "source_sha256",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "source_row",
+      "type": "int32",
+      "nullable": false
+    }
+  ],
+  "arrow_metadata": {
+    "project": "web-data-to-parquet",
+    "contract_version": "1"
+  },
+  "writer": {
+    "version": "2.6",
+    "compression": "NONE",
+    "row_group_size": 2,
+    "store_schema": true
+  }
+}

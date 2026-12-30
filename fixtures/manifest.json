@@ -1,0 +1,22 @@
+{
+  "origin": "original-fictional-fixtures",
+  "pages": [
+    {
+      "url": "https://catalog.example.test/instruments",
+      "observed_at": "2026-12-30T00:00:00Z",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "html": "catalog.html"
+    },
+    {
+      "url": "https://catalog.example.test/unconfirmed",
+      "observed_at": "2026-12-30T00:00:00Z",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Build a Typed Parquet Dataset from Collected Web Records",
+  "meta_title": "Build a Typed Parquet Dataset from Collected Web Records",
+  "description": "Export explicit web records to typed Parquet with exact decimals, nullable UTC timestamps, source provenance, rejected rows and schema/value round-trip checks.",
+  "slug": "web-data-to-parquet",
+  "date": "2026-12-30",
+  "author": "repository-owner",
+  "status": "draft",
+  "keywords": [
+    "web data to parquet",
+    "pyarrow",
+    "decimal schema",
+    "UTC timestamps"
+  ],
+  "canonical_url": "https://github.com/Arritola92/web-data-to-parquet"
+}

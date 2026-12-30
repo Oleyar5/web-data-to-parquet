@@ -1,0 +1,12 @@
+{
+  "name": "web-data-to-parquet",
+  "description": "Export explicit web records to typed Parquet with exact decimals, nullable UTC timestamps, source provenance, rejected rows and schema/value round-trip checks.",
+  "topics": [
+    "parquet",
+    "pyarrow",
+    "web-scraping",
+    "python",
+    "nstdata"
+  ],
+  "language": "English"
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "source_url": "https://catalog.example.test/instruments",
+    "source_row": 4,
+    "candidate": {
+      "item_id": "ITEM-104",
+      "name": "Fictional calibration puck",
+      "unit_price": "3.1415",
+      "currency": "USD",
+      "stock_count": "3",
+      "available_at": null
+    },
+    "reasons": [
+      "invalid_unit_price"
+    ]
+  },
+  {
+    "source_url": "https://catalog.example.test/instruments",
+    "source_row": 5,
+    "candidate": {
+      "item_id": "ITEM-105",
+      "name": "Fictional calibration puck",
+      "unit_price": "12.30",
+      "currency": "USD",
+      "stock_count": "3"
+    },
+    "reasons": [
+      "field_set_mismatch"
+    ]
+  },
+  {
+    "source_url": "https://catalog.example.test/instruments",
+    "source_row": 6,
+    "candidate": {
+      "item_id": "ITEM-106",
+      "name": "Fictional calibration puck",
+      "unit_price": "12.30",
+      "currency": "USD",
+      "stock_count": "3",
+      "available_at": "2026-12-30T01:00:00"
+    },
+    "reasons": [
+      "expected timestamp with timezone and at most microsecond precision"
+    ]
+  },
+  {
+    "source_url": "https://catalog.example.test/instruments",
+    "source_row": 7,
+    "candidate": {
+      "item_id": "ITEM-107",
+      "name": "Fictional calibration puck",
+      "unit_price": "12.30",
+      "currency": "USD",
+      "stock_count": "3",
+      "available_at": null
+    },
+    "reasons": [
+      "duplicate_item_id"
+    ]
+  },
+  {
+    "source_url": "https://catalog.example.test/instruments",
+    "source_row": 8,
+    "candidate": {
+      "item_id": "ITEM-107",
+      "name": "Conflicting fictional item",
+      "unit_price": "12.30",
+      "currency": "USD",
+      "stock_count": "3",
+      "available_at": null
+    },
+    "reasons": [
+      "duplicate_item_id"
+    ]
+  }
+]

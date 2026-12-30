@@ -1,0 +1,38 @@
+[
+  {
+    "item_id": "ITEM-101",
+    "name": "Fictional calibration puck",
+    "unit_price": "12.30",
+    "currency": "USD",
+    "stock_count": 3,
+    "available_at": null,
+    "source_url": "https://catalog.example.test/instruments",
+    "observed_at": "2026-12-30T00:00:00+00:00",
+    "source_sha256": "60e1485b2d6da43c888c7f75c02382a79ea172d407e1e7c9932323cd5485fe09",
+    "source_row": 1
+  },
+  {
+    "item_id": "ITEM-102",
+    "name": "Fictional alignment plate",
+    "unit_price": "0.10",
+    "currency": "USD",
+    "stock_count": 0,
+    "available_at": "2026-12-30T01:00:00+00:00",
+    "source_url": "https://catalog.example.test/instruments",
+    "observed_at": "2026-12-30T00:00:00+00:00",
+    "source_sha256": "60e1485b2d6da43c888c7f75c02382a79ea172d407e1e7c9932323cd5485fe09",
+    "source_row": 2
+  },
+  {
+    "item_id": "ITEM-103",
+    "name": "Fictional scale-bound example",
+    "unit_price": "9999999999.99",
+    "currency": "USD",
+    "stock_count": 1000000,
+    "available_at": "2026-12-30T01:00:00.123456+00:00",
+    "source_url": "https://catalog.example.test/instruments",
+    "observed_at": "2026-12-30T00:00:00+00:00",
+    "source_sha256": "60e1485b2d6da43c888c7f75c02382a79ea172d407e1e7c9932323cd5485fe09",
+    "source_row": 3
+  }
+]

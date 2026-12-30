@@ -1,0 +1,24 @@
+{
+  "origin": "original-fictional-fixtures",
+  "status": "review",
+  "summary": {
+    "observations": 2,
+    "candidates": 8,
+    "accepted": 3,
+    "rejected": 5,
+    "withheld_pages": 1,
+    "row_groups": 2
+  },
+  "complete_input": false,
+  "all_rows_accepted": false,
+  "schema_round_trip": true,
+  "value_round_trip": true,
+  "pyarrow_version": "27.0.0",
+  "withheld_pages": [
+    {
+      "source_url": "https://catalog.example.test/unconfirmed",
+      "reason": "failed_unknown_or_truncated_observation"
+    }
+  ],
+  "output": "records.parquet"
+}
